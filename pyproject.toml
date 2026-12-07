@@ -1,0 +1,23 @@
+[project]
+name = "demo-claude-code-codex-handoff"
+version = "0.1.0"
+description = "Hand work from Claude Code to Codex without starting over"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["scripts"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "PLW"]
